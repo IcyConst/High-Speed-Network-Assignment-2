@@ -1,0 +1,141 @@
+==========================================
+Core Switch Queue Usage Summary
+==========================================
+Generated: Mon Nov 24 01:23:35 AM UTC 2025
+
+Total events: 16000
+
+----------------------------------------
+Switch: Switch_Core_0 (ID: 131)
+----------------------------------------
+  LastQ: min=0 max=24000 avg=135 bytes
+  MinQ:  min=0 max=7500 avg=24 bytes
+  MaxQ:  min=0 max=45512 avg=324 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_1 (ID: 133
+151
+153
+155
+157
+159
+161)
+----------------------------------------
+  LastQ: min=0 max=48256 avg=197 bytes
+  MinQ:  min=0 max=27192 avg=56 bytes
+  MaxQ:  min=0 max=72640 avg=402 bytes
+  Samples: 7000
+
+----------------------------------------
+Switch: Switch_Core_10 (ID: 151)
+----------------------------------------
+  LastQ: min=0 max=30320 avg=145 bytes
+  MinQ:  min=0 max=9064 avg=26 bytes
+  MaxQ:  min=0 max=49692 avg=323 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_11 (ID: 153)
+----------------------------------------
+  LastQ: min=0 max=42448 avg=207 bytes
+  MinQ:  min=0 max=27192 avg=74 bytes
+  MaxQ:  min=0 max=72640 avg=412 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_12 (ID: 155)
+----------------------------------------
+  LastQ: min=0 max=48256 avg=231 bytes
+  MinQ:  min=0 max=13500 avg=50 bytes
+  MaxQ:  min=0 max=66512 avg=441 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_13 (ID: 157)
+----------------------------------------
+  LastQ: min=0 max=34948 avg=186 bytes
+  MinQ:  min=0 max=25756 avg=74 bytes
+  MaxQ:  min=0 max=66512 avg=429 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_14 (ID: 159)
+----------------------------------------
+  LastQ: min=0 max=39192 avg=185 bytes
+  MinQ:  min=0 max=22500 avg=44 bytes
+  MaxQ:  min=0 max=66640 avg=404 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_15 (ID: 161)
+----------------------------------------
+  LastQ: min=0 max=43820 avg=184 bytes
+  MinQ:  min=0 max=12128 avg=44 bytes
+  MaxQ:  min=0 max=57256 avg=365 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_2 (ID: 135)
+----------------------------------------
+  LastQ: min=0 max=46756 avg=198 bytes
+  MinQ:  min=0 max=13628 avg=50 bytes
+  MaxQ:  min=0 max=51704 avg=385 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_3 (ID: 137)
+----------------------------------------
+  LastQ: min=0 max=34628 avg=161 bytes
+  MinQ:  min=0 max=6320 avg=30 bytes
+  MaxQ:  min=0 max=46820 avg=331 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_4 (ID: 139)
+----------------------------------------
+  LastQ: min=0 max=42192 avg=178 bytes
+  MinQ:  min=0 max=10628 avg=36 bytes
+  MaxQ:  min=0 max=52884 avg=354 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_5 (ID: 141)
+----------------------------------------
+  LastQ: min=0 max=42192 avg=184 bytes
+  MinQ:  min=0 max=13500 avg=45 bytes
+  MaxQ:  min=0 max=57256 avg=369 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_6 (ID: 143)
+----------------------------------------
+  LastQ: min=0 max=33320 avg=160 bytes
+  MinQ:  min=0 max=10500 avg=36 bytes
+  MaxQ:  min=0 max=48320 avg=320 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_7 (ID: 145)
+----------------------------------------
+  LastQ: min=0 max=33192 avg=175 bytes
+  MinQ:  min=0 max=12000 avg=35 bytes
+  MaxQ:  min=0 max=41012 avg=319 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_8 (ID: 147)
+----------------------------------------
+  LastQ: min=0 max=53076 avg=198 bytes
+  MinQ:  min=0 max=24064 avg=72 bytes
+  MaxQ:  min=0 max=62076 avg=435 bytes
+  Samples: 1000
+
+----------------------------------------
+Switch: Switch_Core_9 (ID: 149)
+----------------------------------------
+  LastQ: min=0 max=63960 avg=251 bytes
+  MinQ:  min=0 max=15128 avg=57 bytes
+  MaxQ:  min=0 max=66960 avg=429 bytes
+  Samples: 1000
+

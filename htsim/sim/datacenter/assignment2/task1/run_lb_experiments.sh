@@ -6,7 +6,8 @@
 # Parameters Setting (from run_test.sh)
 EXECUTABLE="../../htsim_uec"
 TOPOLOGY="../../topologies/topo_assignment2/fat_tree_128_4os.topo"
-CONNECTION_MATRIX="../../connection_matrices/cm_assignment2/one.cm"
+# CONNECTION_MATRIX="../../connection_matrices/cm_assignment2/one.cm"
+CONNECTION_MATRIX="../../connection_matrices/perm_128n_128c_2MB.cm"
 
 # Output Directory
 OUTPUT_DIR="$(pwd)/results"

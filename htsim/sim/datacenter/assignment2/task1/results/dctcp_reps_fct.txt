@@ -1,0 +1,1045 @@
+
+============================================================
+Flow Completion Time (FCT) Analysis
+============================================================
+
+Found 128 flow completion(s):
+
+Flow 1: flow_103_32
+  FCT: 1052.37 us (1.05 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.20 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1065.87 us
+
+Flow 2: flow_34_109
+  FCT: 1018.87 us (1.02 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.70 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1032.37 us
+
+Flow 3: flow_59_62
+  FCT: 520.35 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.75 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 528.85 us
+
+Flow 4: flow_96_6
+  FCT: 1041.21 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.37 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1054.71 us
+
+Flow 5: flow_19_116
+  FCT: 1053.49 us (1.05 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.19 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1066.99 us
+
+Flow 6: flow_74_51
+  FCT: 1041.08 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.37 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1054.70 us
+
+Flow 7: flow_98_22
+  FCT: 1032.42 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.50 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1046.88 us
+
+Flow 8: flow_26_119
+  FCT: 1009.64 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.85 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1023.26 us
+
+Flow 9: flow_5_93
+  FCT: 1000.28 us (1.00 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.00 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1013.80 us
+
+Flow 10: flow_49_55
+  FCT: 520.78 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.72 Gbps
+  Packets: 481
+  Start: 8.51 us
+  End: 529.29 us
+
+Flow 11: flow_21_97
+  FCT: 1077.12 us (1.08 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.85 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1090.62 us
+
+Flow 12: flow_51_114
+  FCT: 973.72 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.43 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 987.22 us
+
+Flow 13: flow_39_65
+  FCT: 975.18 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.41 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 988.68 us
+
+Flow 14: flow_53_127
+  FCT: 991.60 us (0.99 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.14 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1005.10 us
+
+Flow 15: flow_43_87
+  FCT: 958.13 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.70 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 971.65 us
+
+Flow 16: flow_99_79
+  FCT: 1073.01 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.91 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1086.99 us
+
+Flow 17: flow_50_91
+  FCT: 946.40 us (0.95 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.91 Gbps
+  Packets: 481
+  Start: 14.47 us
+  End: 960.86 us
+
+Flow 18: flow_7_50
+  FCT: 920.80 us (0.92 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.38 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 934.30 us
+
+Flow 19: flow_65_17
+  FCT: 1120.64 us (1.12 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.28 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1134.14 us
+
+Flow 20: flow_64_111
+  FCT: 1081.58 us (1.08 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.79 Gbps
+  Packets: 481
+  Start: 13.51 us
+  End: 1095.09 us
+
+Flow 21: flow_58_53
+  FCT: 523.14 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.58 Gbps
+  Packets: 481
+  Start: 8.51 us
+  End: 531.64 us
+
+Flow 22: flow_20_58
+  FCT: 1055.60 us (1.06 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.16 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1069.22 us
+
+Flow 23: flow_127_83
+  FCT: 978.88 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.35 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 992.86 us
+
+Flow 24: flow_6_70
+  FCT: 1041.57 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.36 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1055.19 us
+
+Flow 25: flow_11_14
+  FCT: 518.95 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.83 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 527.45 us
+
+Flow 26: flow_42_107
+  FCT: 937.65 us (0.94 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.06 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 951.63 us
+
+Flow 27: flow_118_61
+  FCT: 957.31 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.71 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 970.81 us
+
+Flow 28: flow_60_108
+  FCT: 1097.10 us (1.10 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.58 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1111.08 us
+
+Flow 29: flow_30_59
+  FCT: 970.93 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.48 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 984.91 us
+
+Flow 30: flow_13_112
+  FCT: 966.30 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.56 Gbps
+  Packets: 481
+  Start: 13.54 us
+  End: 979.85 us
+
+Flow 31: flow_63_1
+  FCT: 977.00 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.38 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 990.50 us
+
+Flow 32: flow_105_118
+  FCT: 1058.79 us (1.06 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.11 Gbps
+  Packets: 481
+  Start: 13.74 us
+  End: 1072.53 us
+
+Flow 33: flow_61_47
+  FCT: 943.22 us (0.94 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.96 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 956.74 us
+
+Flow 34: flow_120_104
+  FCT: 1004.82 us (1.00 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.92 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1018.44 us
+
+Flow 35: flow_84_106
+  FCT: 1059.33 us (1.06 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.10 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1072.83 us
+
+Flow 36: flow_121_13
+  FCT: 988.35 us (0.99 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.19 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1001.85 us
+
+Flow 37: flow_14_10
+  FCT: 518.69 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.85 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 527.19 us
+
+Flow 38: flow_2_23
+  FCT: 1057.36 us (1.06 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.13 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1070.86 us
+
+Flow 39: flow_48_7
+  FCT: 924.91 us (0.92 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.30 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 938.53 us
+
+Flow 40: flow_0_90
+  FCT: 963.34 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.61 Gbps
+  Packets: 481
+  Start: 15.90 us
+  End: 979.24 us
+
+Flow 41: flow_24_100
+  FCT: 1128.94 us (1.13 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.17 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1142.46 us
+
+Flow 42: flow_100_125
+  FCT: 1091.14 us (1.09 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.66 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1104.66 us
+
+Flow 43: flow_80_75
+  FCT: 1039.39 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.39 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1052.91 us
+
+Flow 44: flow_41_74
+  FCT: 1066.29 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.01 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1080.75 us
+
+Flow 45: flow_106_78
+  FCT: 1124.31 us (1.12 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.23 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1137.83 us
+
+Flow 46: flow_4_3
+  FCT: 519.22 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.82 Gbps
+  Packets: 481
+  Start: 8.62 us
+  End: 527.84 us
+
+Flow 47: flow_75_126
+  FCT: 1007.71 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.88 Gbps
+  Packets: 481
+  Start: 14.02 us
+  End: 1021.73 us
+
+Flow 48: flow_110_24
+  FCT: 1103.75 us (1.10 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.50 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1117.73 us
+
+Flow 49: flow_78_35
+  FCT: 1036.25 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.44 Gbps
+  Packets: 481
+  Start: 13.51 us
+  End: 1049.76 us
+
+Flow 50: flow_12_120
+  FCT: 966.49 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.55 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 980.47 us
+
+Flow 51: flow_52_86
+  FCT: 1007.73 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.88 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 1021.83 us
+
+Flow 52: flow_112_12
+  FCT: 967.95 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.53 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 981.45 us
+
+Flow 53: flow_79_92
+  FCT: 1051.76 us (1.05 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.21 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1065.74 us
+
+Flow 54: flow_97_49
+  FCT: 1037.60 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.42 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1051.58 us
+
+Flow 55: flow_31_41
+  FCT: 1010.26 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.84 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1023.76 us
+
+Flow 56: flow_36_95
+  FCT: 986.25 us (0.99 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.22 Gbps
+  Packets: 481
+  Start: 14.94 us
+  End: 1001.19 us
+
+Flow 57: flow_8_115
+  FCT: 964.32 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.59 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 978.30 us
+
+Flow 58: flow_71_2
+  FCT: 996.45 us (1.00 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.06 Gbps
+  Packets: 481
+  Start: 13.53 us
+  End: 1009.98 us
+
+Flow 59: flow_67_81
+  FCT: 1085.98 us (1.09 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.73 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1099.96 us
+
+Flow 60: flow_73_80
+  FCT: 1073.38 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.91 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 1087.48 us
+
+Flow 61: flow_38_5
+  FCT: 874.47 us (0.87 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 18.30 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 888.45 us
+
+Flow 62: flow_101_29
+  FCT: 1095.46 us (1.10 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.61 Gbps
+  Packets: 481
+  Start: 14.58 us
+  End: 1110.04 us
+
+Flow 63: flow_88_25
+  FCT: 1044.75 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.31 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1058.25 us
+
+Flow 64: flow_47_94
+  FCT: 970.58 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.48 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 984.09 us
+
+Flow 65: flow_90_113
+  FCT: 1064.07 us (1.06 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.04 Gbps
+  Packets: 481
+  Start: 13.54 us
+  End: 1077.61 us
+
+Flow 66: flow_89_101
+  FCT: 1071.54 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.93 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1085.04 us
+
+Flow 67: flow_69_44
+  FCT: 1005.17 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.92 Gbps
+  Packets: 481
+  Start: 14.00 us
+  End: 1019.17 us
+
+Flow 68: flow_25_84
+  FCT: 1027.28 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.58 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1040.78 us
+
+Flow 69: flow_104_73
+  FCT: 1042.10 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.35 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1056.56 us
+
+Flow 70: flow_22_36
+  FCT: 1030.19 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.53 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 1044.29 us
+
+Flow 71: flow_107_31
+  FCT: 1046.08 us (1.05 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.30 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1059.70 us
+
+Flow 72: flow_124_45
+  FCT: 944.49 us (0.94 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.94 Gbps
+  Packets: 481
+  Start: 13.99 us
+  End: 958.48 us
+
+Flow 73: flow_56_30
+  FCT: 1031.63 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.51 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1045.25 us
+
+Flow 74: flow_91_102
+  FCT: 1102.33 us (1.10 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.51 Gbps
+  Packets: 481
+  Start: 14.00 us
+  End: 1116.33 us
+
+Flow 75: flow_86_77
+  FCT: 1043.76 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.33 Gbps
+  Packets: 481
+  Start: 13.99 us
+  End: 1057.75 us
+
+Flow 76: flow_114_27
+  FCT: 1111.43 us (1.11 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.40 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1125.41 us
+
+Flow 77: flow_94_124
+  FCT: 1010.26 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.84 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1024.24 us
+
+Flow 78: flow_76_33
+  FCT: 1052.65 us (1.05 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.20 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1066.27 us
+
+Flow 79: flow_44_18
+  FCT: 1080.78 us (1.08 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.80 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1094.28 us
+
+Flow 80: flow_15_20
+  FCT: 950.01 us (0.95 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.84 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 963.99 us
+
+Flow 81: flow_40_64
+  FCT: 960.95 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.65 Gbps
+  Packets: 481
+  Start: 13.74 us
+  End: 974.70 us
+
+Flow 82: flow_81_48
+  FCT: 942.26 us (0.94 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.98 Gbps
+  Packets: 481
+  Start: 13.74 us
+  End: 956.00 us
+
+Flow 83: flow_92_96
+  FCT: 1004.52 us (1.00 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.93 Gbps
+  Packets: 481
+  Start: 14.00 us
+  End: 1018.52 us
+
+Flow 84: flow_46_37
+  FCT: 519.26 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.81 Gbps
+  Packets: 481
+  Start: 8.62 us
+  End: 527.88 us
+
+Flow 85: flow_54_26
+  FCT: 1084.23 us (1.08 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.76 Gbps
+  Packets: 481
+  Start: 14.94 us
+  End: 1099.17 us
+
+Flow 86: flow_72_85
+  FCT: 1070.52 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.95 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1084.50 us
+
+Flow 87: flow_70_28
+  FCT: 1012.09 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.81 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1026.07 us
+
+Flow 88: flow_62_99
+  FCT: 990.60 us (0.99 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.15 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1004.58 us
+
+Flow 89: flow_117_98
+  FCT: 1132.43 us (1.13 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.13 Gbps
+  Packets: 481
+  Start: 13.52 us
+  End: 1145.95 us
+
+Flow 90: flow_45_68
+  FCT: 1035.50 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.45 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1049.48 us
+
+Flow 91: flow_32_121
+  FCT: 902.78 us (0.90 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.72 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 916.77 us
+
+Flow 92: flow_17_63
+  FCT: 1022.68 us (1.02 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.65 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1036.18 us
+
+Flow 93: flow_122_19
+  FCT: 1032.62 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.49 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1047.08 us
+
+Flow 94: flow_57_42
+  FCT: 922.37 us (0.92 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.35 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 935.99 us
+
+Flow 95: flow_33_40
+  FCT: 521.02 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.71 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 529.52 us
+
+Flow 96: flow_10_110
+  FCT: 971.71 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.47 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 985.21 us
+
+Flow 97: flow_115_117
+  FCT: 518.11 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.88 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 526.61 us
+
+Flow 98: flow_35_46
+  FCT: 521.66 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.67 Gbps
+  Packets: 481
+  Start: 8.51 us
+  End: 530.17 us
+
+Flow 99: flow_1_66
+  FCT: 970.03 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.49 Gbps
+  Packets: 481
+  Start: 13.86 us
+  End: 983.89 us
+
+Flow 100: flow_77_60
+  FCT: 1021.78 us (1.02 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.66 Gbps
+  Packets: 481
+  Start: 13.63 us
+  End: 1035.41 us
+
+Flow 101: flow_123_9
+  FCT: 964.99 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.58 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 979.09 us
+
+Flow 102: flow_109_89
+  FCT: 1066.53 us (1.07 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.00 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1080.99 us
+
+Flow 103: flow_55_122
+  FCT: 964.25 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.59 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 978.71 us
+
+Flow 104: flow_3_72
+  FCT: 961.90 us (0.96 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.63 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 975.88 us
+
+Flow 105: flow_126_34
+  FCT: 967.17 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.54 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 980.68 us
+
+Flow 106: flow_95_38
+  FCT: 981.23 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.31 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 995.33 us
+
+Flow 107: flow_27_52
+  FCT: 974.81 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.41 Gbps
+  Packets: 481
+  Start: 14.48 us
+  End: 989.29 us
+
+Flow 108: flow_68_15
+  FCT: 1009.04 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.86 Gbps
+  Packets: 481
+  Start: 13.55 us
+  End: 1022.59 us
+
+Flow 109: flow_9_39
+  FCT: 919.44 us (0.92 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 17.40 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 933.42 us
+
+Flow 110: flow_16_0
+  FCT: 983.95 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.26 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 997.93 us
+
+Flow 111: flow_119_16
+  FCT: 1031.08 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.52 Gbps
+  Packets: 481
+  Start: 14.10 us
+  End: 1045.18 us
+
+Flow 112: flow_93_67
+  FCT: 1111.79 us (1.11 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.39 Gbps
+  Packets: 481
+  Start: 14.94 us
+  End: 1126.73 us
+
+Flow 113: flow_82_11
+  FCT: 970.17 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.49 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 984.16 us
+
+Flow 114: flow_28_123
+  FCT: 1032.83 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.49 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1047.29 us
+
+Flow 115: flow_111_43
+  FCT: 991.77 us (0.99 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.13 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1005.27 us
+
+Flow 116: flow_18_105
+  FCT: 1167.29 us (1.17 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 13.71 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 1181.75 us
+
+Flow 117: flow_85_56
+  FCT: 953.56 us (0.95 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.78 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 968.03 us
+
+Flow 118: flow_29_4
+  FCT: 1006.45 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.90 Gbps
+  Packets: 481
+  Start: 13.63 us
+  End: 1020.08 us
+
+Flow 119: flow_83_88
+  FCT: 520.09 us (0.52 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 30.76 Gbps
+  Packets: 481
+  Start: 8.50 us
+  End: 528.59 us
+
+Flow 120: flow_23_69
+  FCT: 1161.83 us (1.16 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 13.77 Gbps
+  Packets: 481
+  Start: 14.22 us
+  End: 1176.05 us
+
+Flow 121: flow_113_103
+  FCT: 1042.73 us (1.04 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.34 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1056.35 us
+
+Flow 122: flow_108_71
+  FCT: 1097.89 us (1.10 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.57 Gbps
+  Packets: 481
+  Start: 13.50 us
+  End: 1111.39 us
+
+Flow 123: flow_102_76
+  FCT: 1139.57 us (1.14 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 14.04 Gbps
+  Packets: 481
+  Start: 14.22 us
+  End: 1153.79 us
+
+Flow 124: flow_125_82
+  FCT: 1010.79 us (1.01 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.83 Gbps
+  Packets: 481
+  Start: 15.42 us
+  End: 1026.21 us
+
+Flow 125: flow_116_54
+  FCT: 1019.70 us (1.02 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.69 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 1033.68 us
+
+Flow 126: flow_87_8
+  FCT: 981.96 us (0.98 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.29 Gbps
+  Packets: 481
+  Start: 13.98 us
+  End: 995.94 us
+
+Flow 127: flow_37_21
+  FCT: 1032.96 us (1.03 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 15.49 Gbps
+  Packets: 481
+  Start: 13.62 us
+  End: 1046.58 us
+
+Flow 128: flow_66_57
+  FCT: 967.42 us (0.97 ms)
+  Size: 2,000,000 bytes (1.91 MB)
+  Throughput: 16.54 Gbps
+  Packets: 481
+  Start: 14.46 us
+  End: 981.88 us
+
+
+============================================================
+FCT Statistics:
+============================================================
+  Count:    128
+  Mean:     976.61 us (0.98 ms)
+  Median:   1009.34 us (1.01 ms)
+  Min:      518.11 us (0.52 ms)
+  Max:      1167.29 us (1.17 ms)
+  P50:      1009.64 us (1.01 ms)
+  P95:      1120.64 us (1.12 ms)
+  P99:      1161.83 us (1.16 ms)
+============================================================
+

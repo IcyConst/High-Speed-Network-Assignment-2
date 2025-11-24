@@ -1,11 +1,11 @@
 # Parameters Setting
 EXECUTABLE="../../../build/datacenter/htsim_uec"
-TOPOLOGY="../../topologies/topo_assignment2/fat_tree_128_1os.topo"
+TOPOLOGY="../../topologies/topo_assignment2/fat_tree_128_4os.topo"
 CONNECTION_MATRIX="../../connection_matrices/cm_assignment2/one.cm"
 
 
 
-algo="ecmp"
+algo="reps"
 
 # Run experiment
 $EXECUTABLE \
@@ -21,7 +21,7 @@ $EXECUTABLE \
     -cwnd 10 \
     -mtu 1500 \
     -end 1000 \
-    -failed 128 \
+    -failed 64 \
     -log flow_events \
     -seed 0
 
